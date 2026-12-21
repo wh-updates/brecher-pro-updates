@@ -1,0 +1,16 @@
+{
+    "erstellt":  "2026-12-21T09:48:00.2257439Z",
+    "pc":  {
+               "version":  "2.12.2.0",
+               "datei":  "BrecherPro-update-2.12.2.0.zip",
+               "sha256":  "385a8ee7583a06512e677f6202145ce47ba14ad9b236824306bb9526a1415ec5",
+               "hinweis":  "PC: Link-Liste uebernimmt Adressen beim Einfuegen"
+           },
+    "android":  {
+                    "code":  29,
+                    "version":  "2.18",
+                    "datei":  "BrecherPro-29.apk",
+                    "sha256":  "b3fcbe65ec8c7274aa10961f47286ae2dc07f1f78534ce49bf0559dc8706f09b",
+                    "hinweis":  "PC: Link-Liste uebernimmt Adressen beim Einfuegen"
+                }
+}

@@ -1,0 +1,17 @@
+OxDDM35tGo1i6MUoH5kD9RJwlvCFNQsLcYgeJA3G1OSR4kgkCkQWc2k+RQW0nviy/04JjzH81I4PbfpF3qaKG7bdAivKEp2q1d1btkLie60a6z8beLMGl+3iIRv5I4fFgg0bguLBghZUsCPqcfpllyAL/K+H+7XPUWnxQcZFWEPrrEYJOQ9XQ/V7Q1IU+RGjHoi77l+iRTwcrT4h4DYBJCXDZHNnbsLIKXrTpbtB85AiLbyDjks6K1MmgvBkk09aOMqVBnBH46QAAHE0vl4/6hbK3OwGzdH+mRiYZmqwHC5L265ni6zYpa+U5INsPiaIK95vVncySWPsmaQDKWNCxIVSbU0JdYupIwo2oMQ/Lz/4GBW2DWJVZws5I8admtenqclQ/C/X4Wbt5Rnly7ZRPI/CGWoJYPqk/g1gg2UYlIMG5JzK4+kexY36usfQByK19VJi2sL3MFa/oTWb+uU0wyt2IWxXoFpQi04B+ylXLacxN58+/Ms3F1XXiLzuAkPS
+{
+    "erstellt":  "2026-12-21T09:48:00.2257439Z",
+    "pc":  {
+               "version":  "2.12.2.0",
+               "datei":  "BrecherPro-update-2.12.2.0.zip",
+               "sha256":  "385a8ee7583a06512e677f6202145ce47ba14ad9b236824306bb9526a1415ec5",
+               "hinweis":  "PC: Link-Liste uebernimmt Adressen beim Einfuegen"
+           },
+    "android":  {
+                    "code":  29,
+                    "version":  "2.18",
+                    "datei":  "BrecherPro-29.apk",
+                    "sha256":  "b3fcbe65ec8c7274aa10961f47286ae2dc07f1f78534ce49bf0559dc8706f09b",
+                    "hinweis":  "PC: Link-Liste uebernimmt Adressen beim Einfuegen"
+                }
+}
